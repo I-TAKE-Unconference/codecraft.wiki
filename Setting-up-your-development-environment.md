@@ -12,6 +12,8 @@ The recommended IDE is [IntelliJ IDEA Community Edition](https://www.jetbrains.c
 As we're building a system using the Java platform, the most important requirement of the development environment is having a Java SE Development Kit installed. 
 The flavor used will be Java 8 so you'll need to install the [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
+For Ubuntu you can use this [short guide about installing via the webup8team PPA](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa/).
+
 **Checking for correct setup and version**
 To check that everything is as it should, including correct paths, open up a terminal and run:
 

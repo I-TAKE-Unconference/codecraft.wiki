@@ -11,4 +11,4 @@ This can take a while on the first time, as it downloads the Gradle wrapper and 
 
 If you run into "Error:org.gradle.tooling.GradleConnectionException: Could not execute build using Gradle installation" check project structure ( Ctrl + Alt + Shift + S ) and add your java JDK to the Project SDK.
 
-
+Make sure you are running Oracle's JDK version 8 or above.

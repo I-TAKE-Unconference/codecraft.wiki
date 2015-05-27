@@ -1,5 +1,3 @@
-# Running tests
-
 The tests are run either from the IDE or from the command line.
 
 To run the tests from the IDE use the integrated plugins and features of the IDE, as the tests are build just like regular JUnit tests.

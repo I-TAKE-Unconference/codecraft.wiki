@@ -14,13 +14,13 @@ To fork the main repository, navigate to https://github.com/I-TAKE-Unconference/
 
 You can read more about it on the [Fork a repo GitHub page](https://help.github.com/articles/fork-a-repo/).
 
-This will create your personal fork that will be accessible at https://github.com/<username>/codecraft
+This will create your personal fork that will be accessible at https://github.com/[username]/codecraft
 
 ##  2. Cloning local fork
 
 After forking the main repository you can clone it locally using
 
-    git clone https://github.com/<username>/codecraft
+    git clone https://github.com/[username]/codecraft
 
 ## 3. Developing a new feature
 
